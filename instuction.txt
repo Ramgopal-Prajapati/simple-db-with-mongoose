@@ -1,0 +1,49 @@
+
+
+create folder (folder name )
+clone this project ( git clone "path")
+-- npm install express
+-- npm install nodemon
+-- npm install dotenv
+-- npm install mongodb
+-- npm install mongoose
+
+
+create index.js file 
+create folder (models --{ create enquerie.js file -- (in this file your modules like table)})
+
+
+open terminal and run
+-- nodemon index 
+
+open thuner client and in Body section pass values 
+       {
+        "name":"ramgopal",
+        "email":"ram@gmail.com",
+        "phone ":"34567"
+       }
+    and hit sent button 
+
+
+
+
++++++++++++
+open mongodb campose you will see your database name (conectwithmongoose)  and table name (enqueries) (it will add "s" in your collection name )
+
+
+
+
+
+Now you have:
+
+POST /enquery → Insert
+
+GET /enquery → Get all
+
+GET /enquery/:id → Get by ID
+
+PUT /enquery/:id → Update by ID
+
+DELETE /enquery/:id → Delete by ID
+
+GET /enquery/find/email/:email → Find by email
